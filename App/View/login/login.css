@@ -1,0 +1,75 @@
+:root {
+    --bg: #f6f6f7;
+    --card: #ffffff;
+    --primary: #1f6feb;
+    --secondary: #eaf2ff;
+    --danger: #d9534f;
+    --success: #2e9f66;
+    --warning: #f4b740;
+    --text: #1d2433;
+    --muted: #6e6c6e;
+    --border: #dfe7f3;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-box {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    padding: 30px;
+    width: 400px;
+    border: 1px solid var(--border);
+}
+
+.button-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.register-link {
+    flex: 1;
+    text-align: center;
+    margin-top: 15px;
+}
+
+h2 {
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+button {
+    flex: 1;
+    width: 30%;
+    padding: 10px;
+    margin-top: 10px;
+    background: var(--muted);
+    color: var(--bg);
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+#message {
+    text-align: center;
+    margin-top: 15px;
+}
